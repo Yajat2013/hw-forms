@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Donation Form</title>
+</head>
+<body>
+    <h1>Book Donation Form</h1>
+    <form>
+        <feildset>
+            <legend>Donor Details</legend>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required><br><br>
+            <label for="Donor's password">Donor's Password:</label>
+            <input type="password" id="donor-password" name="donor-password" required><br><br>
+            <label for="Donation date">Donation Date:</label>
+            <input type="date" id="donation-date" name="donation-date" required><br><br>
+        </feildset>
+        <fieldset>
+            <legend>Book Details</legend>
+            <label for="book-category">Book Category:</label><br><br>
+            <select id="book-category">
+         <option value="">-- Book Category --</option><br><br>
+         <option value="fiction">Fiction</option>
+         <option value="non-fiction">Non-Fiction</option>
+         <option value="science">Science</option>
+         <option value="history">History</option>
+
+</select><br><br>
+            
+<label for="book-condition">Book Condition:</label><br>
+            <select id="book-condition" name="book-condition">
+            <input type="radio" name="book-condition" value="new" required> New
+            <input type="radio" name="book-condition" value="used" required> Used
+            <input type="radio" name="book-condition" value="Good" required> Good
+        </fieldset>
+        <fieldset>
+            <legend>Title or notes</legend>
+            <textarea id="notes" name="notes" placeholder="Enter the title of the book or any notes about the donation"></textarea><br><br>
+        </fieldset>
+        <fieldset>
+            <legend>Drop off Day</legend>
+            <input type="checkbox" value="Monday"> Monday<br>
+            <input type="checkbox" value="Wednesday"> Wednesday<br>
+            <input type="checkbox" value="Friday"> Friday<br><br>  
+        </fieldset>
+        <input type="submit" value="donate my book">
+    </form>
+    
+</body>
+</html>
